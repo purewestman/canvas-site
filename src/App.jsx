@@ -118,27 +118,11 @@ const tools = [
   { name: "Compete Bot for Partners", url: "https://purestorage.my.site.com/partners/s/" }
 ];
 
-const regionalLinks = [
-  { text: "Partner Enablement Deck 101 (Zone B example)", url: "https://docs.google.com/presentation/d/1aa3P_Mhv6X6-5i3j2ztZ8zF4O7-HIzHPSjlewy3AoUY" },
-  { text: "Partner Technical Training Links", url: "https://docs.google.com/presentation/d/12TqtqiVRggiLyc7wop_tImYltreyCUpE" },
-  { text: "Welcome – 20 mins (Bootcamp opening)", url: "https://docs.google.com/presentation/d/1dD97QEGT36ZklMeK7AhMyfZ2rvOpeWIl" },
-  { text: "FY27 EMEA/LATAM Fast Start", url: "https://docs.google.com/presentation/d/1Qze-IaVu_d1cf5Ra2BTDrqK8F6sE3rjQhcUswW7GtvU" },
-  { text: "Tools & Resources – 2026-02-10 Dubai", url: "https://docs.google.com/presentation/d/1_c8TBsu-REOW6TySLPMykQLOY5yWsO2M" },
-];
 
-const trackerLinks = [
-  { text: "FY27 Partner Technical Events tracker", url: "https://docs.google.com/spreadsheets/d/12hnXioBVtlWsie-HfdRYN3EvJd8aggKO6eiakvO2Ntk" },
-  { text: "Unified Partner Tracker – EMEA", url: "https://docs.google.com/spreadsheets/d/1W59BOv_m6aGfiXJCV9AOOqnJ6V3LLv_yoLpfkHqACfk" },
-  { text: "Jo'burg Partner SE Bootcamp agenda", url: "https://docs.google.com/spreadsheets/d/1YOZmtkOyrOMAUvBsMsKRPGib-UpUKyqhhJaUGYzI00M" },
-  { text: "ProductPriority ZA Channel tracker", url: "https://docs.google.com/spreadsheets/d/1JWgnfu5y3FEhL9FqJ_kCSYQ3XN7ZvDgdXM6a1N9pE2A" },
-  { text: "Train the Trainer – Distributor Delivered SE Bootcamp", url: "https://docs.google.com/presentation/d/1abY52cb-V4vPwCR2x1SfGjs1VNGIaFM1hDGj80GvZXQ" },
-  { text: "Distributor Delivered SE Bootcamp – Accreditation Process", url: "https://docs.google.com/document/d/1H0ZeIkvz12T6uw5MqRqGEpf4w3s14vLh_UqL_EMuFYY" },
-];
 
 const tabs = [
   { id: 'journey', label: 'SE Journey Map', icon: <Map className="w-4 h-4" /> },
   { id: 'tools', label: 'Platforms & Tools', icon: <Wrench className="w-4 h-4" /> },
-  { id: 'regional', label: 'EMEA / South Africa', icon: <Globe2 className="w-4 h-4" /> },
 ];
 
 export default function App() {
@@ -244,112 +228,6 @@ export default function App() {
           </div>
         );
 
-      case 'regional':
-        return (
-          <div>
-            <h2 className="text-3xl font-bold mb-4" style={{ color: colors.pureOrange }}>EMEA & South Africa Overlays</h2>
-            <p className="text-lg mb-8" style={{ color: colors.ashGray }}>
-              While the core curriculum is global, here are the regional nuances and execution details specifically for Zone B (South Africa/EMEA).
-            </p>
-            
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              {/* Zone B Card */}
-              <div className="bg-white p-8 rounded-xl shadow-md border-t-4" style={{ borderColor: colors.basilGreen }}>
-                <Globe2 className="w-10 h-10 mb-4" style={{ color: colors.basilGreen }} />
-                <h3 className="text-xl font-bold mb-3" style={{ color: colors.ashGray }}>Program Zoning (Zone B)</h3>
-                <p className="text-gray-700 mb-4">
-                  South Africa operates as Zone B. For tier compliance (Elite/Ambassador), entities typically need 3 SEs to complete <strong>Simply Pure + Technical Sales Pro</strong>, plus a minimum number through SE Bootcamp.
-                </p>
-                <div className="bg-[#FFF5E3] p-3 rounded text-sm font-semibold mb-4">
-                  Reference: Partner Enablement Deck 101 uses Mbulase (SA) as a worked example.
-                </div>
-                <a 
-                  href="https://docs.google.com/presentation/d/1aa3P_Mhv6X6-5i3j2ztZ8zF4O7-HIzHPSjlewy3AoUY"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center text-[#FF7023] font-medium hover:underline"
-                >
-                  <ExternalLink className="w-4 h-4 mr-2" />
-                  View Partner Enablement Deck 101
-                </a>
-              </div>
-
-              {/* Tactical Assets Card */}
-              <div className="bg-white p-8 rounded-xl shadow-md border-t-4" style={{ borderColor: colors.clayPink }}>
-                <Wrench className="w-10 h-10 mb-4" style={{ color: colors.clayPink }} />
-                <h3 className="text-xl font-bold mb-3" style={{ color: colors.ashGray }}>Tactical Assets & Trackers</h3>
-                <ul className="space-y-3 text-gray-700">
-                  {trackerLinks.map((link, idx) => (
-                    <li key={idx} className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 mr-2 text-green-600 shrink-0 mt-0.5"/>
-                      <a 
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-[#FF7023] font-medium hover:underline"
-                      >
-                        {link.text}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* EMEA Resources Card */}
-              <div className="bg-white p-8 rounded-xl shadow-md border-t-4" style={{ borderColor: colors.pureOrange }}>
-                <BookOpen className="w-10 h-10 mb-4" style={{ color: colors.pureOrange }} />
-                <h3 className="text-xl font-bold mb-3" style={{ color: colors.ashGray }}>EMEA / SA Resources</h3>
-                <p className="text-gray-600 text-sm mb-4">Decks and assets that adapt the global journey for EMEA and South Africa.</p>
-                <ul className="space-y-3 text-gray-700">
-                  {regionalLinks.map((link, idx) => (
-                    <li key={idx} className="flex items-start">
-                      <ExternalLink className="w-4 h-4 mr-2 text-[#FF7023] shrink-0 mt-1"/>
-                      <a 
-                        href={link.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-[#FF7023] font-medium hover:underline"
-                      >
-                        {link.text}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-
-              {/* Community Execution Card */}
-              <div className="bg-white p-8 rounded-xl shadow-md border border-[#D0C8BA]">
-                <h3 className="text-xl font-bold mb-3" style={{ color: colors.pureOrange }}>Community Execution</h3>
-                <p className="text-gray-700">
-                  If you are a smaller or emerging partner, join <strong>Orange Belt EMEA on Fridays (13:00 SAST)</strong> for an ongoing technical series that complements this journey.
-                </p>
-                <p className="text-gray-700 mt-2">
-                  If your business is Distributor-led in SSA, your main SE Bootcamp experience may be delivered by our distributors. It follows the same global agenda and fully counts towards the program.
-                </p>
-                <div className="mt-4 flex flex-wrap gap-3">
-                  <a 
-                    href="https://docs.google.com/presentation/d/1VKM_8CnvvkGCNfLiKSk6JYrDQ5Pv6j_4"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center text-[#FF7023] font-medium hover:underline text-sm"
-                  >
-                    <ExternalLink className="w-4 h-4 mr-1" />
-                    RSA & SADC Partner Plan
-                  </a>
-                  <a 
-                    href="https://docs.google.com/presentation/d/1TVICDKsPbV13Den98etqOC7TmY8CoktB"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center text-[#FF7023] font-medium hover:underline text-sm"
-                  >
-                    <ExternalLink className="w-4 h-4 mr-1" />
-                    Q3 Channel SWOT – SADC
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        );
       
       default:
         return null;
@@ -408,10 +286,7 @@ export default function App() {
           <p className="text-sm" style={{ color: colors.walnutBrown }}>
             © {new Date().getFullYear()} Everpure Partner Enablement — FY27 Global Standard
           </p>
-          <div className="flex items-center gap-2 text-sm" style={{ color: colors.basilGreen }}>
-            <Globe2 className="w-4 h-4" />
-            Zone B — South Africa / EMEA
-          </div>
+
         </div>
       </footer>
     </div>
